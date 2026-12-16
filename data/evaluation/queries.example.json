@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "languages": ["en", "hi"],
+  "queries": [
+    {
+      "id": "example-en-001",
+      "query": "I am a small farmer and need financial help to buy seeds and fertiliser.",
+      "language": "en",
+      "relevant_scheme_ids": ["REPLACE_WITH_VERIFIED_SCHEME_ID"],
+      "relevant_passage_ids": [],
+      "category": "direct",
+      "split": "development",
+      "notes": "Example only. Replace with a verified query and gold label.",
+      "validated_by": ""
+    },
+    {
+      "id": "example-hi-001",
+      "query": "मेरे पास छोटी जमीन है और मुझे बीज तथा खाद के लिए सहायता चाहिए।",
+      "language": "hi",
+      "relevant_scheme_ids": ["REPLACE_WITH_VERIFIED_SCHEME_ID"],
+      "relevant_passage_ids": [],
+      "category": "cross_lingual",
+      "split": "development",
+      "notes": "Example only. Replace with a verified query and gold label.",
+      "validated_by": "Aniket Yadav"
+    }
+  ]
+}
