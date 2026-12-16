@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ed">
+    <meta name="description" content="Find official farmer-scheme information by meaning in Hindi or English.">
+    <title>SchemeSetu — find support that fits</title>
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+    <link rel="stylesheet" href="/static/app.css">
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="SchemeSetu home">
+        <span class="brand-mark" aria-hidden="true">से</span>
+        <span>Scheme<span class="brand-light">Setu</span></span>
+      </a>
+      <div class="topbar-note"><span class="status-dot"></span> Official sources · Hindi + English</div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> FARMER SUPPORT, MADE FINDABLE</div>
+          <h1 id="page-title">The right support<br>starts with <em>your words.</em></h1>
+          <p class="hero-description">
+            Describe what you need in Hindi or English. Find relevant farmer schemes with passages and links from official government sources.
+          </p>
+        </div>
+        <div class="hero-stamp" aria-label="Built for farmers in India">
+          <span class="stamp-sun" aria-hidden="true">✳</span>
+          <span>Built for<br>farmers in India</span>
+        </div>
+      </section>
+
+      <section class="search-panel" aria-label="Search official schemes">
+        <form id="search-form">
+          <label for="query" class="field-label">WHAT ARE YOU LOOKING FOR?</label>
+          <div class="input-shell">
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+            </span>
+            <textarea id="query" name="query" rows="2" maxlength="2000"
+              placeholder="उदाहरण: बारिश से फसल खराब हो गई है, क्या मदद मिल सकती है?&#10;Example: My crop was damaged by heavy rain. What support can I get?"
+              required minlength="2" aria-describedby="search-hint voice-hint"></textarea>
+            <button id="search-button" type="submit">
+              <span>Find support</span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </button>
+          </div>
+          <div class="search-meta">
+            <span id="search-hint">Search naturally — or press Ctrl+Enter (⌘+Enter on Mac).</span>
+            <span id="char-count">0 / 2000</span>
+          </div>
+          <p id="voice-hint" class="voice-hint">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8"></path></svg>
+            Use your device's voice typing while this box is focused (Windows: Win+H; phone: keyboard mic). SchemeSetu receives text only and does not record audio.
+          </p>
+        </form>
+
+        <div class="examples">
+          <span class="examples-label">TRY A SEARCH</span>
+          <button type="button" class="example-chip" data-query="I need help with the cost of seeds and fertiliser.">Seeds &amp; inputs</button>
+          <button type="button" class="example-chip" data-query="मेरी फसल बारिश से खराब हो गई है। बीमा की मदद कैसे मिलेगी?">फसल का नुकसान</button>
+          <button type="button" class="example-chip" data-query="I need a short-term loan for farming and want to know about low-interest credit.">Farm credit</button>
+        </div>
+      </section>
+
+      <section id="results-section" class="results-section" aria-live="polite" aria-busy="false">
+        <div class="results-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> A GOOD PLACE TO START</div>
+            <h2 id="results-title">Find your next step.</h2>
+          </div>
+          <div class="source-assurance"><span aria-hidden="true">↗</span> Every result links to its official source</div>
+        </div>
+        <div id="results" class="results-grid">
+          <article class="welcome-card">
+            <div class="welcome-icon" aria-hidden="true">✳</div>
+            <div>
+              <h3>Start with your situation</h3>
+              <p>Ask in your own words. SchemeSetu searches official passages by meaning, not just matching keywords.</p>
+            </div>
+            <span class="welcome-arrow" aria-hidden="true">→</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="how-section" aria-label="How SchemeSetu works">
+        <div class="how-title">
+          <div class="eyebrow"><span class="eyebrow-line"></span> SIMPLE. SOURCED. YOURS.</div>
+          <h2>Search you can<br><em>check for yourself.</em></h2>
+        </div>
+        <div class="how-steps">
+          <article class="how-step">
+            <span class="step-number">01</span>
+            <div><h3>Ask in your language</h3><p>Write what you need in Hindi or English. No forms or scheme jargon.</p></div>
+          </article>
+          <article class="how-step">
+            <span class="step-number">02</span>
+            <div><h3>Match by meaning</h3><p>Param 2 Embedding finds related official information, even when the words differ.</p></div>
+          </article>
+          <article class="how-step">
+            <span class="step-number">03</span>
+            <div><h3>Verify at the source</h3><p>Read the official passage and visit the government website before applying.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="notice">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p><strong>Information, not a decision.</strong> Scheme rules can change and eligibility depends on your circumstances. Confirm current details with the official department before applying.</p>
+      </aside>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true">से</span><span>Scheme<span class="brand-light">Setu</span></span></a>
+      <p>Built for BharatGen Embeddathon · Powered by Param 2 Embedding</p>
+      <a href="https://bharatgen.com/models/text/param-2-embedding/" target="_blank" rel="noopener noreferrer">About the model <span aria-hidden="true">↗</span></a>
+    </footer>
+
+    <template id="result-template">
+      <article class="result-card">
+        <div class="card-topline">
+          <span class="match-label"><span class="match-dot"></span> CLOSEST MATCH</span>
+          <span class="language-label"></span>
+        </div>
+        <h3 class="scheme-name"></h3>
+        <p class="section-name"></p>
+        <div class="passage-label">FROM THE OFFICIAL SOURCE</div>
+        <blockquote class="passage-text"></blockquote>
+        <div class="card-footer">
+          <span class="source-name"></span>
+          <a class="source-link" target="_blank" rel="noopener noreferrer">Verify on official site <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="last-checked"></p>
+      </article>
+    </template>
+  </body>
+</html>

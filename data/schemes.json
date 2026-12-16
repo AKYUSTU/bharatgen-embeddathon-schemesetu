@@ -1,0 +1,89 @@
+{
+  "version": "0.2.0",
+  "passages": [
+    {
+      "id": "pm-kisan-annual-support",
+      "scheme_id": "pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "section": "Income support",
+      "text": "Eligible farmer families may receive Rs 6,000 per year through direct bank transfers; scheme exclusions apply.",
+      "source_url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines(English).pdf",
+      "publisher": "Department of Agriculture & Farmers Welfare, Government of India",
+      "language": "en",
+      "accessed_at": "2026-12-16",
+      "source_note": "Original paraphrase of the official operational guidelines. Check current eligibility and exclusions at the source."
+    },
+    {
+      "id": "pm-kisan-installments",
+      "scheme_id": "pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "section": "Payment schedule",
+      "text": "Eligible farmers receive the annual support in three payments of Rs 2,000, spaced roughly four months apart.",
+      "source_url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines(English).pdf",
+      "publisher": "Department of Agriculture & Farmers Welfare, Government of India",
+      "language": "en",
+      "accessed_at": "2026-12-16",
+      "source_note": "Original paraphrase of the official operational guidelines; confirm current payment information at the source."
+    },
+    {
+      "id": "pm-kisan-ekyc",
+      "scheme_id": "pm-kisan",
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "section": "Registered farmer requirements",
+      "text": "Farmers registered with PM-KISAN are required to complete electronic KYC, according to the notice observed on the official portal.",
+      "source_url": "https://pmkisan.gov.in/",
+      "publisher": "Department of Agriculture & Farmers Welfare, Government of India",
+      "language": "en",
+      "accessed_at": "2026-12-16",
+      "source_note": "Notice displayed on the official PM-KISAN portal when checked; verify whether this notice still applies to your case."
+    },
+    {
+      "id": "pmfby-overview",
+      "scheme_id": "pmfby",
+      "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "section": "About the scheme",
+      "text": "PMFBY is a government crop-insurance programme supported by a shared service platform.",
+      "source_url": "https://www.pmfby.gov.in/",
+      "publisher": "Pradhan Mantri Fasal Bima Yojana, Government of India",
+      "language": "en",
+      "accessed_at": "2026-12-16",
+      "source_note": "Original paraphrase of the official portal description. Covered crops, dates, and state participation can vary."
+    },
+    {
+      "id": "pmfby-self-application",
+      "scheme_id": "pmfby",
+      "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "section": "Farmer Corner",
+      "text": "The portal offers a self-service area where farmers can access crop-insurance applications.",
+      "source_url": "https://www.pmfby.gov.in/",
+      "publisher": "Pradhan Mantri Fasal Bima Yojana, Government of India",
+      "language": "en",
+      "accessed_at": "2026-12-16",
+      "source_note": "The official portal provides a Farmer Corner entry for applying; check current crop and season availability there."
+    },
+    {
+      "id": "pmfby-claim-status",
+      "scheme_id": "pmfby",
+      "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "section": "Application status and crop-loss reporting",
+      "text": "The portal lets farmers check application progress, submit grievances, and report crop losses.",
+      "source_url": "https://www.pmfby.gov.in/",
+      "publisher": "Pradhan Mantri Fasal Bima Yojana, Government of India",
+      "language": "en",
+      "accessed_at": "2026-12-16",
+      "source_note": "Original paraphrase of tools listed on the official portal. Follow its current reporting timelines and instructions."
+    },
+    {
+      "id": "kcc-low-interest-credit",
+      "scheme_id": "kcc",
+      "scheme_name": "Kisan Credit Card (KCC) / Modified Interest Subvention Scheme",
+      "section": "Short-term crop credit",
+      "text": "KCC offers eligible farmers short-term crop loans at concessional rates, with an additional incentive for timely repayment.",
+      "source_url": "https://agriwelfare.gov.in/offerings/schemes-services/kcc",
+      "publisher": "Department of Agriculture & Farmers Welfare, Government of India",
+      "language": "en",
+      "accessed_at": "2026-12-16",
+      "source_note": "Original paraphrase of the Department's KCC/MISS scheme page. Conditions, rates, and participating lenders must be verified at the official source."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "version": "0.2.0",
+  "languages": ["en", "hi"],
+  "labeling_note": "Initial author-curated development set. Labels and Hindi phrasing have not yet been independently reviewed; do not present its metrics as user-validated.",
+  "queries": [
+    {
+      "id": "en-pmkisan-001",
+      "query": "I am a farmer looking for yearly income support from the government.",
+      "language": "en",
+      "relevant_scheme_ids": ["pm-kisan"],
+      "category": "direct",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "hi-pmkisan-001",
+      "query": "मैं किसान हूँ और सरकार से सालाना आर्थिक सहायता पाना चाहता हूँ।",
+      "language": "hi",
+      "relevant_scheme_ids": ["pm-kisan"],
+      "category": "cross_lingual",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "en-pmkisan-002",
+      "query": "How much money does PM-KISAN pay in a year and how often?",
+      "language": "en",
+      "relevant_scheme_ids": ["pm-kisan"],
+      "category": "direct",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "hi-pmkisan-002",
+      "query": "पीएम किसान योजना की किस्त कितनी मिलती है?",
+      "language": "hi",
+      "relevant_scheme_ids": ["pm-kisan"],
+      "category": "cross_lingual",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "en-pmkisan-003",
+      "query": "Is eKYC required for a registered PM Kisan farmer?",
+      "language": "en",
+      "relevant_scheme_ids": ["pm-kisan"],
+      "category": "direct",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "hi-pmkisan-003",
+      "query": "पीएम किसान की रकम सीधे बैंक खाते में आती है या नहीं?",
+      "language": "hi",
+      "relevant_scheme_ids": ["pm-kisan"],
+      "category": "cross_lingual",
+      "split": "test",
+      "validated_by": ""
+    },
+    {
+      "id": "en-pmfby-001",
+      "query": "My crop was damaged by heavy rain. Where can I find crop insurance help?",
+      "language": "en",
+      "relevant_scheme_ids": ["pmfby"],
+      "category": "paraphrase",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "hi-pmfby-001",
+      "query": "बारिश और ओलों से फसल खराब हो गई है, बीमा के लिए कहाँ जाऊँ?",
+      "language": "hi",
+      "relevant_scheme_ids": ["pmfby"],
+      "category": "cross_lingual",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "en-pmfby-002",
+      "query": "Can I apply for crop insurance online by myself?",
+      "language": "en",
+      "relevant_scheme_ids": ["pmfby"],
+      "category": "direct",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "hi-pmfby-002",
+      "query": "फसल बीमा आवेदन का स्टेटस कैसे देखूँ?",
+      "language": "hi",
+      "relevant_scheme_ids": ["pmfby"],
+      "category": "cross_lingual",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "en-pmfby-003",
+      "query": "I need to report crop loss and raise an insurance grievance.",
+      "language": "en",
+      "relevant_scheme_ids": ["pmfby"],
+      "category": "direct",
+      "split": "test",
+      "validated_by": ""
+    },
+    {
+      "id": "hi-pmfby-003",
+      "query": "मेरी फसल का नुकसान हुआ है, बीमा कंपनी से शिकायत कैसे करूँ?",
+      "language": "hi",
+      "relevant_scheme_ids": ["pmfby"],
+      "category": "cross_lingual",
+      "split": "test",
+      "validated_by": ""
+    },
+    {
+      "id": "en-kcc-001",
+      "query": "I need a short-term loan to buy seeds and fertiliser for my farm.",
+      "language": "en",
+      "relevant_scheme_ids": ["kcc"],
+      "category": "paraphrase",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "hi-kcc-001",
+      "query": "खेती के खर्च के लिए कम ब्याज पर कर्ज़ या किसान क्रेडिट कार्ड चाहिए।",
+      "language": "hi",
+      "relevant_scheme_ids": ["kcc"],
+      "category": "cross_lingual",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "en-kcc-002",
+      "query": "Is there a farmer credit card with a concession for repaying on time?",
+      "language": "en",
+      "relevant_scheme_ids": ["kcc"],
+      "category": "direct",
+      "split": "development",
+      "validated_by": ""
+    },
+    {
+      "id": "hi-kcc-002",
+      "query": "मुझे फसल बोने के लिए बैंक से ऋण चाहिए।",
+      "language": "hi",
+      "relevant_scheme_ids": ["kcc"],
+      "category": "cross_lingual",
+      "split": "test",
+      "validated_by": ""
+    },
+    {
+      "id": "en-out-of-scope-001",
+      "query": "What time does the Mumbai local train leave for Churchgate?",
+      "language": "en",
+      "relevant_scheme_ids": [],
+      "category": "out_of_scope",
+      "split": "test",
+      "validated_by": ""
+    },
+    {
+      "id": "hi-out-of-scope-001",
+      "query": "मुझे पासपोर्ट का नवीनीकरण कैसे करना है?",
+      "language": "hi",
+      "relevant_scheme_ids": [],
+      "category": "out_of_scope",
+      "split": "test",
+      "validated_by": ""
+    },
+    {
+      "id": "en-out-of-scope-002",
+      "query": "car insurance",
+      "language": "en",
+      "relevant_scheme_ids": [],
+      "category": "out_of_scope",
+      "split": "test",
+      "validated_by": ""
+    }
+  ]
+}
