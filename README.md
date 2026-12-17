@@ -4,7 +4,7 @@
 
 > A citizen describes their situation in Hindi or English and finds relevant farmer-scheme information with cited passages and direct links to official sources.
 
-**Status:** Working prototype tested with the event Param 2 API. Evaluation is preliminary; source reuse terms and Hindi relevance labels still need review.
+**Status:** Working prototype tested with the event Param 2 API. Source reuse terms and Hindi relevance labels still need review; the final paraphrased corpus needs a fresh evaluation run.
 
 **Repository:** https://github.com/AKYUSTU/bharatgen-embeddathon-schemesetu
 
@@ -14,7 +14,7 @@
 
 Government scheme information is fragmented across portals and documents. Scheme names and eligibility language often differ from the words citizens use, and information may be available in a language the citizen does not read comfortably.
 
-SchemeSetu is designed to let a user describe a real situation—such as needing crop insurance, a business loan, or social-security support—and retrieve the most relevant official passages without requiring exact keyword matches.
+SchemeSetu lets a farmer describe a need—such as crop damage, annual income support, or short-term crop credit—and retrieves relevant official source passages without requiring exact scheme names.
 
 ## The user
 
@@ -33,10 +33,19 @@ The initial audience is small and marginal farmers. The prototype covers a delib
 
 The product **finds and displays short, source-attributed passages**. It does not generate answers, summaries, translations, eligibility decisions, or advice. Results are starting points, not confirmation of eligibility.
 
+## Embeddathon submission summary
+
+- **Project name:** SchemeSetu.
+- **Use case:** A farmer affected by crop damage may not know the name of the crop-insurance scheme. They describe the problem in Hindi or English and get a relevant official passage and a link to verify details.
+- **What it does:** SchemeSetu embeds the query with Param 2 Embedding and compares it with cached embeddings of a small, curated farmer-scheme corpus. It shows the closest source passages and official links, or a no-close-match message.
+- **Who it is for:** Farmers in India looking for starting-point information about PM-KISAN, PMFBY crop insurance, and Kisan Credit Card crop credit.
+- **Future direction:** Expand the source-reviewed corpus, independently validate Hindi relevance labels, improve out-of-scope detection, and test the experience with farmers before broad deployment.
+- **Languages tested:** Hindi and English queries are present in the 19-query development set. The query labels and Hindi phrasing have not been independently reviewed; this is not a claim of full support for all 22 Indian languages.
+- **Live demo:** No public demo is deployed. The local `127.0.0.1` address is not accessible to judges.
+
 ## Languages
 
-- English.
-- Hindi-to-English retrieval queries; the current query labels and phrasing have not yet been independently reviewed.
+- Hindi and English query examples; Hindi-to-English retrieval. The current query labels and phrasing have not yet been independently reviewed.
 - Param 2 Embedding supports 22 Indian languages and English, but we will only claim support for languages we actually evaluate.
 
 ## Voice input and privacy
@@ -87,9 +96,9 @@ AI coding tools may be used during development, but they are not runtime depende
 
 See [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for sources, provenance, and outstanding terms review.
 
-## Evaluation plan
+## Evaluation
 
-We will publish the evaluation dataset, script, saved outputs, and honest failure analysis.
+The evaluation dataset and reproducible script are in `data/evaluation/` and `scripts/evaluate.py`. The script saves per-query rankings and scores, language-specific metrics, a BM25 baseline, and threshold diagnostics to `data/evaluation/results.json`.
 
 ### Test coverage
 
@@ -115,7 +124,7 @@ Latency and end-to-end success with real users are not measured yet.
 
 Param 2 semantic retrieval will be compared with a deterministic BM25/keyword baseline. BM25 is a lexical retrieval algorithm, not another AI model.
 
-`data/evaluation/queries.json` is an initial author-curated development set. Its labels and Hindi phrasing have not yet been independently reviewed. The example configuration uses a 0.635 no-match threshold. Evaluation before the latest corpus paraphrasing pass reported 16/16 in-scope top-1 results and 0/3 out-of-scope false positives on query dataset version 0.2.0. Because the source passages have since changed, those measurements are stale; rebuild the index and rerun evaluation before reporting results. The threshold is provisional and the dataset is small.
+`data/evaluation/queries.json` is an initial author-curated development set of 19 queries. Its relevance labels and Hindi phrasing have not been independently reviewed. On the earlier, verbatim-excerpt corpus, Param 2 achieved top-1 accuracy 1.00 and Recall@3 1.00 on 16 in-scope queries; BM25 top-1 accuracy was 0.50. At threshold 0.635, all 3 out-of-scope queries were rejected. The complete historical report is [`results.pre-paraphrase.json`](data/evaluation/results.pre-paraphrase.json). These are historical preliminary results only: the source passages were subsequently rewritten as original paraphrases, so the scores must not be presented as evaluation of the current corpus. Rerun the evaluation against the current data before submission.
 
 The evaluator's threshold candidate is a diagnostic derived from this small labeled set, not an automatic production setting. Review the scored queries, add and independently label out-of-scope and in-scope cases, then validate any threshold change before submission. No scores or user feedback are fabricated.
 
@@ -144,6 +153,8 @@ Copy-Item .env.example .env
 ```
 
 Fill `.env` locally with the official event API base URL, the Param 2 model identifier, and your API key. Never commit or share the API key. Do not guess the model identifier or use another model.
+
+Alternatively, install runtime dependencies with `python -m pip install -r requirements.txt`.
 
 ### Verify the environment
 
@@ -211,6 +222,6 @@ The evaluation writes measured output to `data/evaluation/results.json`. The tes
 
 ## Credits and licence
 
-Built for BharatGen Embeddathon 2026 at Techfest, IIT Bombay. Open-source libraries and public datasets will be credited in the final submission.
+Built for BharatGen Embeddathon 2026 at Techfest, IIT Bombay. Government-source links and attribution are recorded in [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md). Runtime and development libraries are listed in [pyproject.toml](pyproject.toml) and [requirements.txt](requirements.txt); no external dataset is bundled.
 
 Source code is released under the [MIT License](LICENSE). Government documents and datasets remain subject to their respective terms.
