@@ -1,0 +1,688 @@
+{
+  "evaluated_at": "2026-12-17T07:52:39.232297+00:00",
+  "dataset_version": "0.2.0",
+  "dataset_labeling_note": "Initial author-curated development set. Labels and Hindi phrasing have not yet been independently reviewed; do not present its metrics as user-validated.",
+  "model_configured": "param2-embedding",
+  "threshold": 0.635,
+  "query_count": 19,
+  "passage_count": 7,
+  "query_embedding_batches": 3,
+  "param2": {
+    "queries": 16,
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "top_1_accuracy": 1.0,
+    "mrr": 1.0
+  },
+  "param2_after_no_match_threshold": {
+    "queries": 16,
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "top_1_accuracy": 1.0,
+    "mrr": 1.0
+  },
+  "threshold_calibration": {
+    "in_scope_queries": 16,
+    "in_scope_queries_with_relevant_result": 16,
+    "out_of_scope_queries_with_results": 3,
+    "minimum_relevant_similarity": 0.6361,
+    "maximum_out_of_scope_similarity": 0.5224,
+    "perfect_separation_possible": true,
+    "candidate_threshold": 0.57925,
+    "candidate_top_1_accuracy": 1.0,
+    "candidate_recall_at_3": 1.0,
+    "candidate_out_of_scope_false_positives": 0,
+    "candidate_out_of_scope_false_positive_rate": 0.0
+  },
+  "bm25": {
+    "queries": 16,
+    "recall_at_1": 0.4375,
+    "recall_at_3": 0.5,
+    "recall_at_5": 0.5,
+    "top_1_accuracy": 0.4375,
+    "mrr": 0.4688
+  },
+  "per_language": {
+    "en": {
+      "param2": {
+        "queries": 8,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "top_1_accuracy": 1.0,
+        "mrr": 1.0
+      },
+      "bm25": {
+        "queries": 8,
+        "recall_at_1": 0.875,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "top_1_accuracy": 0.875,
+        "mrr": 0.9375
+      }
+    },
+    "hi": {
+      "param2": {
+        "queries": 8,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "top_1_accuracy": 1.0,
+        "mrr": 1.0
+      },
+      "bm25": {
+        "queries": 8,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "top_1_accuracy": 0.0,
+        "mrr": 0.0
+      }
+    }
+  },
+  "out_of_scope_queries": 3,
+  "out_of_scope_false_positives": 0,
+  "out_of_scope_false_positive_rate": 0.0,
+  "per_query": [
+    {
+      "id": "en-pmkisan-001",
+      "language": "en",
+      "expected": [
+        "pm-kisan"
+      ],
+      "param2_ranked": [
+        "pm-kisan",
+        "pmfby",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.7535
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.646
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.6423
+        }
+      ],
+      "param2_after_threshold": [
+        "pm-kisan",
+        "pmfby",
+        "kcc"
+      ],
+      "bm25_ranked": [
+        "pmfby",
+        "pm-kisan",
+        "kcc"
+      ]
+    },
+    {
+      "id": "hi-pmkisan-001",
+      "language": "hi",
+      "expected": [
+        "pm-kisan"
+      ],
+      "param2_ranked": [
+        "pm-kisan",
+        "kcc",
+        "pmfby"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.7204
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.6486
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.6224
+        }
+      ],
+      "param2_after_threshold": [
+        "pm-kisan",
+        "kcc"
+      ],
+      "bm25_ranked": []
+    },
+    {
+      "id": "en-pmkisan-002",
+      "language": "en",
+      "expected": [
+        "pm-kisan"
+      ],
+      "param2_ranked": [
+        "pm-kisan",
+        "kcc",
+        "pmfby"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.7084
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.5625
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.5025
+        }
+      ],
+      "param2_after_threshold": [
+        "pm-kisan"
+      ],
+      "bm25_ranked": [
+        "pm-kisan",
+        "pmfby",
+        "kcc"
+      ]
+    },
+    {
+      "id": "hi-pmkisan-002",
+      "language": "hi",
+      "expected": [
+        "pm-kisan"
+      ],
+      "param2_ranked": [
+        "pm-kisan",
+        "pmfby",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.715
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.5911
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.5809
+        }
+      ],
+      "param2_after_threshold": [
+        "pm-kisan"
+      ],
+      "bm25_ranked": []
+    },
+    {
+      "id": "en-pmkisan-003",
+      "language": "en",
+      "expected": [
+        "pm-kisan"
+      ],
+      "param2_ranked": [
+        "pm-kisan",
+        "kcc",
+        "pmfby"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.8111
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.5462
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.5231
+        }
+      ],
+      "param2_after_threshold": [
+        "pm-kisan"
+      ],
+      "bm25_ranked": [
+        "pm-kisan",
+        "pmfby",
+        "kcc"
+      ]
+    },
+    {
+      "id": "hi-pmkisan-003",
+      "language": "hi",
+      "expected": [
+        "pm-kisan"
+      ],
+      "param2_ranked": [
+        "pm-kisan",
+        "pmfby",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.6389
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.5553
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.5284
+        }
+      ],
+      "param2_after_threshold": [
+        "pm-kisan"
+      ],
+      "bm25_ranked": []
+    },
+    {
+      "id": "en-pmfby-001",
+      "language": "en",
+      "expected": [
+        "pmfby"
+      ],
+      "param2_ranked": [
+        "pmfby",
+        "kcc",
+        "pm-kisan"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.675
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.5533
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.5238
+        }
+      ],
+      "param2_after_threshold": [
+        "pmfby"
+      ],
+      "bm25_ranked": [
+        "pmfby",
+        "kcc"
+      ]
+    },
+    {
+      "id": "hi-pmfby-001",
+      "language": "hi",
+      "expected": [
+        "pmfby"
+      ],
+      "param2_ranked": [
+        "pmfby",
+        "pm-kisan",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.6447
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.5391
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.5303
+        }
+      ],
+      "param2_after_threshold": [
+        "pmfby"
+      ],
+      "bm25_ranked": []
+    },
+    {
+      "id": "en-pmfby-002",
+      "language": "en",
+      "expected": [
+        "pmfby"
+      ],
+      "param2_ranked": [
+        "pmfby",
+        "pm-kisan",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.7591
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.5746
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.4839
+        }
+      ],
+      "param2_after_threshold": [
+        "pmfby"
+      ],
+      "bm25_ranked": [
+        "pmfby",
+        "kcc",
+        "pm-kisan"
+      ]
+    },
+    {
+      "id": "hi-pmfby-002",
+      "language": "hi",
+      "expected": [
+        "pmfby"
+      ],
+      "param2_ranked": [
+        "pmfby",
+        "pm-kisan",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.6866
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.5986
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.4898
+        }
+      ],
+      "param2_after_threshold": [
+        "pmfby"
+      ],
+      "bm25_ranked": []
+    },
+    {
+      "id": "en-pmfby-003",
+      "language": "en",
+      "expected": [
+        "pmfby"
+      ],
+      "param2_ranked": [
+        "pmfby",
+        "pm-kisan",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.6623
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.5306
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.5049
+        }
+      ],
+      "param2_after_threshold": [
+        "pmfby"
+      ],
+      "bm25_ranked": [
+        "pmfby",
+        "pm-kisan",
+        "kcc"
+      ]
+    },
+    {
+      "id": "hi-pmfby-003",
+      "language": "hi",
+      "expected": [
+        "pmfby"
+      ],
+      "param2_ranked": [
+        "pmfby",
+        "pm-kisan",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.6361
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.5213
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.4916
+        }
+      ],
+      "param2_after_threshold": [
+        "pmfby"
+      ],
+      "bm25_ranked": []
+    },
+    {
+      "id": "en-kcc-001",
+      "language": "en",
+      "expected": [
+        "kcc"
+      ],
+      "param2_ranked": [
+        "kcc",
+        "pm-kisan",
+        "pmfby"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.7098
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.6013
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.5517
+        }
+      ],
+      "param2_after_threshold": [
+        "kcc"
+      ],
+      "bm25_ranked": [
+        "kcc",
+        "pmfby",
+        "pm-kisan"
+      ]
+    },
+    {
+      "id": "hi-kcc-001",
+      "language": "hi",
+      "expected": [
+        "kcc"
+      ],
+      "param2_ranked": [
+        "kcc",
+        "pm-kisan",
+        "pmfby"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.7613
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.6112
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.5757
+        }
+      ],
+      "param2_after_threshold": [
+        "kcc"
+      ],
+      "bm25_ranked": []
+    },
+    {
+      "id": "en-kcc-002",
+      "language": "en",
+      "expected": [
+        "kcc"
+      ],
+      "param2_ranked": [
+        "kcc",
+        "pm-kisan",
+        "pmfby"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.7185
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.5692
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.5119
+        }
+      ],
+      "param2_after_threshold": [
+        "kcc"
+      ],
+      "bm25_ranked": [
+        "kcc",
+        "pmfby",
+        "pm-kisan"
+      ]
+    },
+    {
+      "id": "hi-kcc-002",
+      "language": "hi",
+      "expected": [
+        "kcc"
+      ],
+      "param2_ranked": [
+        "kcc",
+        "pm-kisan",
+        "pmfby"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.6685
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.577
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.5401
+        }
+      ],
+      "param2_after_threshold": [
+        "kcc"
+      ],
+      "bm25_ranked": []
+    },
+    {
+      "id": "en-out-of-scope-001",
+      "language": "en",
+      "expected": [],
+      "param2_ranked": [
+        "pmfby",
+        "pm-kisan",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.3202
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.3166
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.3076
+        }
+      ],
+      "param2_after_threshold": [],
+      "bm25_ranked": [
+        "kcc",
+        "pm-kisan",
+        "pmfby"
+      ]
+    },
+    {
+      "id": "hi-out-of-scope-001",
+      "language": "hi",
+      "expected": [],
+      "param2_ranked": [
+        "pm-kisan",
+        "pmfby",
+        "kcc"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.4222
+        },
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.4112
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.3267
+        }
+      ],
+      "param2_after_threshold": [],
+      "bm25_ranked": []
+    },
+    {
+      "id": "en-out-of-scope-002",
+      "language": "en",
+      "expected": [],
+      "param2_ranked": [
+        "pmfby",
+        "kcc",
+        "pm-kisan"
+      ],
+      "param2_scored_ranked": [
+        {
+          "scheme_id": "pmfby",
+          "similarity": 0.5224
+        },
+        {
+          "scheme_id": "kcc",
+          "similarity": 0.4106
+        },
+        {
+          "scheme_id": "pm-kisan",
+          "similarity": 0.4053
+        }
+      ],
+      "param2_after_threshold": [],
+      "bm25_ranked": [
+        "pmfby"
+      ]
+    }
+  ]
+}

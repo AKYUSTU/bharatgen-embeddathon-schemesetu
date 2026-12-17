@@ -4,7 +4,7 @@
 
 > A citizen describes their situation in Hindi or English and finds relevant farmer-scheme information with cited passages and direct links to official sources.
 
-**Status:** Working prototype tested with the event Param 2 API. Source reuse terms and Hindi relevance labels still need review; the final paraphrased corpus needs a fresh evaluation run.
+**Status:** Working prototype tested with the event Param 2 API. Current-corpus evaluation is recorded below; source reuse terms and Hindi relevance labels still need independent review.
 
 **Repository:** https://github.com/AKYUSTU/bharatgen-embeddathon-schemesetu
 
@@ -124,7 +124,7 @@ Latency and end-to-end success with real users are not measured yet.
 
 Param 2 semantic retrieval will be compared with a deterministic BM25/keyword baseline. BM25 is a lexical retrieval algorithm, not another AI model.
 
-`data/evaluation/queries.json` is an initial author-curated development set of 19 queries. Its relevance labels and Hindi phrasing have not been independently reviewed. On the earlier, verbatim-excerpt corpus, Param 2 achieved top-1 accuracy 1.00 and Recall@3 1.00 on 16 in-scope queries; BM25 top-1 accuracy was 0.50. At threshold 0.635, all 3 out-of-scope queries were rejected. The complete historical report is [`results.pre-paraphrase.json`](data/evaluation/results.pre-paraphrase.json). These are historical preliminary results only: the source passages were subsequently rewritten as original paraphrases, so the scores must not be presented as evaluation of the current corpus. Rerun the evaluation against the current data before submission.
+`data/evaluation/queries.json` is an initial author-curated development set of 19 queries. Its relevance labels and Hindi phrasing have not been independently reviewed. In the 17 December 2026 evaluation against the current seven-passage paraphrased corpus, Param 2 achieved top-1 accuracy 1.00, Recall@3 1.00, and MRR 1.00 on 16 in-scope queries. BM25 achieved top-1 accuracy 0.4375 and Recall@3 0.50. At the configured 0.635 threshold, 0 of 3 out-of-scope queries returned results. The full current report is [`data/evaluation/results.json`](data/evaluation/results.json); the earlier verbatim-excerpt run is retained separately as [`results.pre-paraphrase.json`](data/evaluation/results.pre-paraphrase.json). These are preliminary results from a small, unreviewed test set, not user validation.
 
 The evaluator's threshold candidate is a diagnostic derived from this small labeled set, not an automatic production setting. Review the scored queries, add and independently label out-of-scope and in-scope cases, then validate any threshold change before submission. No scores or user feedback are fabricated.
 
